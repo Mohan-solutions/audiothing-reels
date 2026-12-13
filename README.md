@@ -66,3 +66,4 @@ It drives the tape circuit before the delay, adding warmth and grit that builds 
 Audiothing Reels is a product of AudioThing. Windows and VST are trademarks of their respective owners. Feature names and shortcut behavior may change between plugin versions.
 
 <!-- m:de042c3b89 -->
+
